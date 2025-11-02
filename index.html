@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StreamaX - Live streaming sports content for avid fans, fantasy players, and cord-cutters. Watch your favorite sports anytime, anywhere.">
+  <meta name="keywords" content="live sports streaming, sports content, watch sports online, fantasy sports, cord cutting, college sports">
+  <title>StreamaX - Live Sports Streaming Platform | Watch Sports Online</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+/* Zappy Attribution Header Styles */
+.zappy-header {
+  position: static;
+  width: 100%;
+  background: white;
+  box-shadow: 0px 4px 19px 0px rgba(0,0,0,0.04);
+  padding: 16px 10px;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  color: #4a4a4a;
+  line-height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 21px;
+}
+
+    .zappy-header p {
+      margin: 0;
+      padding: 0;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 21px;
+      white-space: nowrap;
+      display: inline-block;
+      vertical-align: baseline;
+      margin-bottom: 0 !important;
+    }
+
+.zappy-header .created-by {
+  text-transform: lowercase;
+  font-weight: 400;
+}
+
+.zappy-header .zappy-link {
+  font-weight: 700;
+  color: #4a4a4a;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.zappy-header .zappy-link:hover {
+  opacity: 0.7;
+}</style>
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Zappy Attribution Header -->
+<div id="zappy-attribution-header" class="zappy-header" style="display: none;">
+  <p>
+    <span>Happily </span>
+    <span class="created-by">created by</span> 
+    <a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" class="zappy-link">Zappy</a>
+  </p>
+</div>
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="nav-brand">
+        <a href="/" class="logo-link">
+          <img src="assets/streamax-sports-media-and-entertainment-logo.webp" alt="streamax" class="logo" />
+        </a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+      </button>
+      <button class="phone-header-btn" aria-label="Call us">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="/features">Features</a></li>
+        <li><a href="/sports">Sports</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <img data-placeholder="hero-1" data-context="Wide dynamic shot of excited sports fans watching live game on multiple screens in modern sports bar, vibrant atmosphere with red and blue lighting" src="assets/streamax-sports-media-and-entertainment-hero-hero-1.webp" alt="Live sports streaming experience" class="hero-bg">
+    <div class="container hero-content">
+      <h1>Experience Live Sports Like Never Before</h1>
+      <p class="hero-subtitle">Stream your favorite games in HD quality. Anytime. Anywhere. Any device.</p>
+      <div class="hero-cta">
+        <a href="/contact" class="btn btn-primary">Start Streaming</a>
+        <a href="/features" class="btn btn-secondary">Explore Features</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-banner">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Live Events Monthly</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Sports Covered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">1M+</div>
+          <div class="stat-label">Active Viewers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Non-Stop Action</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-showcase">
+    <div class="container">
+      <h2 class="section-title">Why Choose StreamaX?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <img data-placeholder="service-1" data-context="Close-up of smartphone displaying live basketball game stream with HD quality indicator and real-time score overlay" src="assets/streamax-sports-media-and-entertainment-service-service-1.webp" alt="HD streaming quality">
+          <div class="feature-content">
+            <h3>Crystal Clear HD Streaming</h3>
+            <p>Watch every play in stunning high definition. Our adaptive streaming technology ensures smooth playback even on slower connections.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <img data-placeholder="service-2" data-context="Multiple devices showing synchronized live sports content - laptop, tablet, smartphone displaying same football match" src="assets/streamax-sports-media-and-entertainment-service-service-2.webp" alt="Multi-device streaming">
+          <div class="feature-content">
+            <h3>Watch on Any Device</h3>
+            <p>Stream seamlessly across all your devices. Start on your phone, continue on your tablet, finish on your smart TV.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <img data-placeholder="service-3" data-context="Live sports dashboard showing real-time statistics, player performance metrics, and fantasy league updates on screen" src="assets/streamax-sports-media-and-entertainment-service-service-3.webp" alt="Real-time updates">
+          <div class="feature-content">
+            <h3>Real-Time Stats &amp; Updates</h3>
+            <p>Get instant access to live scores, player stats, and game analytics. Perfect for fantasy league players.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sports-coverage">
+    <div class="container">
+      <h2 class="section-title">Comprehensive Sports Coverage</h2>
+      <p class="section-intro">From mainstream leagues to niche sports, we've got you covered with live streaming access to the sports you love.</p>
+      <div class="sports-grid">
+        <div class="sport-item">
+          <img data-placeholder="service-4" data-context="Action shot of professional football players in intense game moment, stadium lights creating dramatic atmosphere" src="assets/streamax-sports-media-and-entertainment-service-service-4.webp" alt="Football coverage">
+          <h3>Football</h3>
+          <p>NFL, College Football, International Leagues</p>
+        </div>
+        <div class="sport-item">
+          <img data-placeholder="service-5" data-context="Dynamic basketball dunk action with player mid-air, arena crowd visible in background" src="assets/streamax-sports-media-and-entertainment-service-service-5.webp" alt="Basketball coverage">
+          <h3>Basketball</h3>
+          <p>NBA, NCAA, EuroLeague, WNBA</p>
+        </div>
+        <div class="sport-item">
+          <img data-placeholder="service-6" data-context="Baseball pitcher in wind-up motion at night game, stadium packed with fans" src="assets/streamax-sports-media-and-entertainment-service-service-6.webp" alt="Baseball coverage">
+          <h3>Baseball</h3>
+          <p>MLB, Minor Leagues, College Baseball</p>
+        </div>
+        <div class="sport-item">
+          <img data-placeholder="service-7" data-context="Soccer player executing powerful kick with ball in motion, international stadium setting" src="assets/streamax-sports-media-and-entertainment-service-service-7.webp" alt="Soccer coverage">
+          <h3>Soccer</h3>
+          <p>Premier League, La Liga, Champions League</p>
+        </div>
+        <div class="sport-item">
+          <img data-placeholder="service-8" data-context="Ice hockey players battling for puck with dramatic ice spray effect, NHL arena atmosphere" src="assets/streamax-sports-media-and-entertainment-service-service-8.webp" alt="Hockey coverage">
+          <h3>Hockey</h3>
+          <p>NHL, College Hockey, International</p>
+        </div>
+        <div class="sport-item">
+          <img data-placeholder="service-9" data-context="Tennis player serving at grand slam tournament, packed stadium stands visible" src="assets/streamax-sports-media-and-entertainment-service-service-9.webp" alt="Tennis coverage">
+          <h3>Tennis</h3>
+          <p>Grand Slams, ATP, WTA Tours</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="audience-spotlight">
+    <div class="container">
+      <h2 class="section-title">Built for Every Sports Fan</h2>
+      <div class="audience-cards">
+        <div class="audience-card">
+          <div class="audience-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Avid Sports Fans</h3>
+          <p>Never miss a moment of the action. Follow multiple sports and teams with our comprehensive live coverage and on-demand replays.</p>
+        </div>
+        <div class="audience-card">
+          <div class="audience-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3>Fantasy League Players</h3>
+          <p>Get the real-time updates and detailed stats you need to dominate your fantasy leagues. Live scoring and player performance tracking included.</p>
+        </div>
+        <div class="audience-card">
+          <div class="audience-icon">
+            <i class="fas fa-tv"></i>
+          </div>
+          <h3>Cord-Cutters</h3>
+          <p>Ditch expensive cable packages without sacrificing sports access. Stream all your favorite games at a fraction of the cost.</p>
+        </div>
+        <div class="audience-card">
+          <div class="audience-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>College Sports Followers</h3>
+          <p>Support your alma mater with exclusive coverage of college sports across all divisions and conferences.</p>
+        </div>
+        <div class="audience-card">
+          <div class="audience-icon">
+            <i class="fas fa-globe"></i>
+          </div>
+          <h3>Expat Sports Enthusiasts</h3>
+          <p>Stay connected to home country sports no matter where you are. Stream games from leagues around the world.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Transform Your Sports Viewing?</h2>
+        <p>Join millions of fans streaming live sports on StreamaX. Get started today and never miss another game.</p>
+        <a href="/contact" class="btn btn-primary btn-large">Get Started Now</a>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/[business_phone]" target="_blank" class="whatsapp-float" aria-label="WhatsApp" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  
+    <!-- Legal Footer -->
+    <footer class="legal-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="all-rights-reserved">
+            <p>© 2025 streamax. All rights reserved.</p>
+          </div>
+          <div class="footer-social"><a href="[social_facebook]" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+<a href="[social_instagram]" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="[social_twitter]" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+<a href="[social_youtube]" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+<a href="[social_whatsapp]" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
+          <div class="footer-legal">
+            <a href="privacy.html" target="_blank" rel="noopener" aria-label="Privacy Policy">
+              Privacy Policy
+            </a>
+            <span class="separator">|</span>
+            <a href="accessibility.html" target="_blank" rel="noopener" aria-label="Accessibility">
+              Accessibility
+            </a>
+            <span class="separator">|</span>
+            <a href="terms.html" target="_blank" rel="noopener" aria-label="Terms & Conditions">
+              Terms & Conditions
+            </a>
+          </div>
+        </div>
+        <div class="zappy-attribution">
+          <p>Generated by Zappy</p>
+        </div>
+      </div>
+    </footer>
+
+
+<!-- Zappy Attribution Header Script -->
+<script>
+(function() {
+  var websiteId = '83049315-da45-42f3-87c7-69bc9cdaba35';
+  
+  // Don't show header in preview mode
+  var currentUrl = window.location.href;
+  var isPreview = currentUrl.includes('/preview/') || 
+                  currentUrl.includes('/preview-fullscreen/') || 
+                  currentUrl.includes('localhost:5001') ||
+                  currentUrl.includes('localhost:3000');
+  
+  if (isPreview) {
+    return; // Exit early in preview mode
+  }
+  
+  fetch('https://api.zappy5.com/api/website/' + websiteId + '/tier')
+    .then(function(response) { return response.json(); })
+    .then(function(data) {
+      if (data.showAttribution) {
+        var header = document.getElementById('zappy-attribution-header');
+        if (header) {
+          header.style.display = 'block';
+        }
+      }
+    })
+    .catch(function(error) {
+      console.error('Failed to check tier:', error);
+    });
+})();
+</script>
+    <div data-integration="accessibility:toolbar"></div>
+    <script src="script.js"></script>
+</body></html>
